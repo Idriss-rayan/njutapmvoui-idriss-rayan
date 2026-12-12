@@ -1,0 +1,22 @@
+Déposez vos images ici avec ces noms :
+
+profile.jpg               photo de profil
+papachou-icon.png, ara-icon.png, nour-icon.png, idrastore-icon.png, employee-manager-icon.png   logos affichés en grand sur les cards des projets
+github-contributions.png  graphe de contributions GitHub
+github-indicators.png     indicateurs de contributions GitHub
+linkedin-1.png            capture LinkedIn 1
+linkedin-2.png            capture LinkedIn 2
+linkedin-3.png            capture LinkedIn 3
+
+Captures des projets (affichées dans la fiche du projet) :
+papachou/    idrastore/    nour/    ara/
+
+Pour ajouter une icône à un autre projet, ajoutez icon:'img/nom-icon.png' dans le projet, dans portfolio.html.
+Pour ajouter ou retirer une capture, modifiez la liste "shots" du projet.
+Une image absente n'est pas un problème : un emplacement vide s'affiche à sa place.
+
+Papachou : captures regroupées par thème dans portfolio.html (PROJECTS > papachou > groups).
+Chaque groupe a un titre, une phrase d'introduction et une liste de captures {src, title, text}.
+Pour un autre projet, la même structure "groups" peut remplacer "shots".
+
+Thème clair / sombre : bouton en haut à droite. Le choix est mémorisé ; par défaut, le thème suit celui de l'appareil.

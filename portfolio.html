@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Njutapmvoui Idriss Rayan – Portfolio</title>
+<meta name="description" content="Projects and certifications of Njutapmvoui Idriss Rayan, Computer Science and Engineering undergraduate focused on AI, software engineering and cloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<style>
+:root{
+  --bg:#f3f9fb; --card:#ffffff; --ink:#12283b; --muted:#5e7686; --line:#d3e5eb;
+  --teal:#14708f; --mint:#3db394; --amber:#ffb45c; --tint:#e6f4f6;
+  --grad:linear-gradient(135deg,#14708f,#3db394);
+  --wm:#14708f; --wm-o:.13;
+  color-scheme:light; --bz1:#2c3b49; --bz2:#0d1720; --sh:rgba(18,40,59,.25);
+}
+:root[data-theme="dark"]{
+  color-scheme:dark; --bg:#0c1822; --card:#122533; --ink:#e8f2f6; --muted:#9db4c1; --line:#234255; --teal:#6cc8e6; --tint:#173244; --wm:#6cc8e6; --wm-o:.10;
+  --bz1:#3b5266; --bz2:#16222c; --sh:rgba(0,0,0,.5);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark; --bg:#0c1822; --card:#122533; --ink:#e8f2f6; --muted:#9db4c1; --line:#234255; --teal:#6cc8e6; --tint:#173244; --wm:#6cc8e6; --wm-o:.10;
+    --bz1:#3b5266; --bz2:#16222c; --sh:rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+body,.pc,.cc,.count,.sh a{transition:background-color .25s,border-color .25s,color .25s}
+body{margin:0;background:radial-gradient(900px 520px at 88% -4%,rgba(61,179,148,.16),transparent 62%),radial-gradient(820px 520px at -6% 34%,rgba(20,112,143,.14),transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:400 16px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+/* Header */
+header.wrap{padding:28px 22px 6px}
+.id{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.id h1{margin:0;font-size:1.3rem;line-height:1.25;font-weight:600}
+.id p{margin:0;color:var(--muted);font-size:.9rem}
+.contact{margin-left:auto;display:flex;gap:18px;font-size:.92rem}
+
+/* Section titles */
+h2{font-size:1.75rem;font-weight:700;margin:38px 0 6px;line-height:1.2}
+.lead{margin:0 0 18px;color:var(--muted)}
+
+/* Photo de profil */
+.avatar{position:relative;width:100px;height:100px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:700;letter-spacing:.5px;overflow:hidden;flex:none;box-shadow:0 0 0 3px var(--card),0 0 0 5px var(--teal)}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Emplacement d'image : l'image couvre l'emplacement ; si le fichier est absent, l'emplacement reste visible */
+.shot{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--tint);aspect-ratio:var(--ar,16 / 10)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.fit img{object-fit:contain;background:var(--card)}
+.shot .ph{position:absolute;inset:0;display:grid;place-content:center;gap:4px;text-align:center;padding:12px;color:var(--muted);font-size:.8rem;border:2px dashed var(--line);border-radius:14px}
+.shot .ph[hidden]{display:none}
+.shot .ph b{font-size:.9rem;color:var(--teal);font-weight:600}
+.shot.icon{background:var(--grad)}
+.shot.icon .bg{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;filter:blur(22px) saturate(1.15);transform:scale(1.1)}
+.shot.icon .logo{inset:0;width:100%;height:100%;object-fit:contain;padding:6%;box-sizing:border-box;filter:drop-shadow(0 8px 18px rgba(0,0,0,.3))}
+.shot.proj .ph{background:var(--grad);color:rgba(255,255,255,.85);border:0;border-radius:0}
+.shot.proj .ph .big{font-size:2.4rem;font-weight:700;color:#fff;letter-spacing:1px;line-height:1.1}
+
+/* Projets : grille de cards */
+.pc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.pc:hover,.pc:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(18,40,59,.14)}
+.pc .shot{border:0;border-radius:0;border-bottom:1px solid var(--line)}
+.pc .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc .t{font-size:1.15rem;font-weight:600;line-height:1.3}
+.pc .d{color:var(--muted);font-size:.9rem}
+.pc .s{margin-top:auto;padding-top:8px;font-size:.78rem;color:var(--teal);font-weight:500}
+
+/* GitHub et LinkedIn */
+.info{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px 22px;margin:0 0 20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:0 0 18px}
+.stat{background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-size:1.8rem;font-weight:700;line-height:1.15;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:.85rem}
+.det{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.det li{position:relative;padding-left:22px;line-height:1.55}
+.det li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--grad)}
+.det b{color:var(--ink);font-weight:600}
+.zoom{display:block;cursor:zoom-in;border-radius:14px;transition:transform .2s,box-shadow .2s}
+.zoom:hover,.zoom:focus-visible{transform:translateY(-3px);box-shadow:0 12px 28px var(--sh)}
+.fig figcaption b{display:block;color:var(--ink);font-weight:600}
+.gh2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.li{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.fig{margin:0}
+.fig figcaption{margin-top:8px;color:var(--muted);font-size:.85rem}
+.sect-link{margin-top:24px}
+.about p{margin:0 0 12px;max-width:80ch}
+.about p:last-child{margin:0}
+.about b{font-weight:600;color:var(--ink)}
+.playc{margin:26px 0 0}
+.playc img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+
+/* Certifications : grille d'images */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin:0;padding:0;list-style:none}
+.cgrid.main{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.cgrid.pgrid{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.cc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.cc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(18,40,59,.14)}
+.cc a.img{display:block;background:var(--tint);aspect-ratio:11 / 8.5}
+.cc a.img img{display:block;width:100%;height:100%;object-fit:cover}
+.cc .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.cc .name{font-size:.92rem;font-weight:600;line-height:1.35;color:var(--ink);text-decoration:none}
+.cc .name:hover{color:var(--teal);text-decoration:underline}
+.cc .m{color:var(--muted);font-size:.8rem}
+.cc .fl{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:6px}
+.cc .f{font-size:.82rem;font-weight:500}
+.cgrid.main .name{font-size:1rem}
+h3.grp{font-size:1.1rem;font-weight:600;margin:30px 0 12px;display:flex;align-items:baseline;gap:8px}
+h3.grp span{color:var(--muted);font-size:.9rem;font-weight:500}
+
+/* Visionneuse PDF */
+body:has(dialog[open]){overflow:hidden}
+dialog#pv{border:0;padding:0;width:min(1000px,94vw);height:92vh;max-width:none;max-height:none;border-radius:14px;background:var(--card);color:var(--ink);overflow:hidden}
+dialog#pv[open]{display:flex;flex-direction:column}
+dialog#pv::backdrop{background:rgba(8,20,30,.75)}
+.pvbar{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.pvbar b{flex:1;min-width:0;font-size:.95rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pvbar a{font-size:.85rem;font-weight:500;white-space:nowrap}
+.pvbar button{border:0;background:var(--tint);color:var(--teal);font:600 .85rem Poppins,sans-serif;padding:7px 16px;border-radius:99px;cursor:pointer}
+.pvbar button:hover{filter:brightness(.95)}
+#pvf{flex:1;width:100%;border:0;background:#fff}
+.cc a.img{cursor:zoom-in}
+
+/* Project detail */
+.back{display:inline-block;margin:26px 0 8px;font-weight:500;text-decoration:none}
+.back::before{content:"\2039";margin-right:8px;font-size:1.3rem;line-height:1}
+.back:hover{text-decoration:underline}
+#detail{max-width:860px}
+.dimg{display:block;width:100%;max-height:460px;object-fit:contain;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 22px}
+#detail h1{font-size:2.2rem;line-height:1.2;margin:10px 0 6px}
+.tag{color:var(--muted);font-size:1.1rem;margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{background:var(--tint);color:var(--teal);font-size:.8rem;font-weight:500;padding:4px 12px;border-radius:99px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:0 0 8px;padding:18px 0;border-block:1px solid var(--line)}
+.facts dt{font-size:.8rem;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-weight:500}
+.sec h3{font-size:1.15rem;margin:28px 0 8px}
+.sec p{margin:0;max-width:68ch}
+.sec ul{margin:0;padding-left:20px;max-width:68ch}
+.sec li{margin:4px 0}
+.contact{align-items:center}
+.tt{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--teal);cursor:pointer;padding:0;transition:transform .2s,background-color .2s}
+.tt:hover{transform:rotate(18deg);background:var(--tint)}
+.tt svg{width:19px;height:19px}
+.tt .sun{display:none}
+:root[data-theme="dark"] .tt .sun{display:block}
+:root[data-theme="dark"] .tt .moon{display:none}
+
+/* Captures : cadre de téléphone */
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 22px;align-items:start}
+.sh{margin:0}
+.sh a{display:block;position:relative;padding:6px;border-radius:30px;background:linear-gradient(155deg,var(--bz1),var(--bz2));box-shadow:0 12px 28px var(--sh),inset 0 0 0 1px rgba(255,255,255,.1);cursor:zoom-in;transition:transform .2s,box-shadow .2s}
+.sh a::before{content:"";position:absolute;z-index:1;top:13px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#05090d;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.sh a:hover,.sh a:focus-visible{transform:translateY(-5px);box-shadow:0 18px 36px var(--sh),inset 0 0 0 1px rgba(255,255,255,.14)}
+.sh img{display:block;width:100%;aspect-ratio:9 / 19.5;object-fit:contain;border:0;border-radius:24px;background:#141010}
+.shots.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr))}
+.shots.wide .sh a{padding:0;background:none;border-radius:12px;box-shadow:0 6px 18px var(--sh)}
+.shots.wide .sh a::before{display:none}
+.shots.wide .sh img{aspect-ratio:auto;height:auto;object-fit:contain;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.sh figcaption{margin-top:12px;font-size:.86rem;color:var(--muted);line-height:1.5}
+.sh figcaption b{display:block;color:var(--ink);font-weight:600;font-size:.95rem;margin-bottom:2px}
+.cnt{display:inline-block;margin-left:8px;vertical-align:middle;font-size:.78rem;font-weight:500;color:var(--teal);background:var(--tint);padding:2px 10px;border-radius:99px}
+
+/* Groupes de captures */
+.gnav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:0 0 4px;scrollbar-width:none;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.gnav::-webkit-scrollbar{display:none}
+.gnav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 .8rem Poppins,sans-serif;padding:6px 14px;border-radius:99px;cursor:pointer;white-space:nowrap;transition:border-color .15s,color .15s,background-color .15s}
+.gnav button:hover{border-color:var(--teal);color:var(--teal)}
+.sgrp{margin:30px 0 0;padding:20px 20px 24px;background:linear-gradient(180deg,var(--tint),transparent 70%);border:1px solid var(--line);border-radius:20px;scroll-margin-top:62px}
+.sgrp h4{display:flex;align-items:center;gap:10px;margin:0 0 4px;font-size:1.1rem;font-weight:600}
+.sgrp h4 .n{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;font-size:.82rem;font-weight:600}
+.sgrp h4 .c{margin-left:auto;font-size:.78rem;font-weight:500;color:var(--muted);background:var(--card);border:1px solid var(--line);padding:2px 10px;border-radius:99px}
+.sgrp .gi{margin:0 0 20px;color:var(--muted);font-size:.9rem;max-width:68ch}
+
+/* Visionneuse d'images */
+dialog#lb{border:0;padding:0;background:transparent;color:#fff;max-width:none;max-height:none;width:100vw;height:100vh;overflow:hidden}
+dialog#lb[open]{display:grid;place-items:center}
+dialog#lb::backdrop{background:rgba(6,14,22,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:min(92vw,560px)}
+#lb.wide figure{max-width:calc(100vw - 150px)}
+#lb.wide img{max-height:82vh;border-radius:12px}
+#lb img{display:block;max-width:100%;max-height:76vh;width:auto;height:auto;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lb figcaption{text-align:center;font-size:.9rem;line-height:1.5;color:rgba(255,255,255,.82)}
+#lb figcaption b{display:block;color:#fff;font-size:1.05rem;font-weight:600}
+#lb figcaption em{display:block;margin-top:6px;font-style:normal;font-size:.78rem;color:rgba(255,255,255,.55)}
+#lb button{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font:400 1.6rem/1 Poppins,sans-serif;cursor:pointer;transition:background-color .15s}
+#lb button:hover{background:rgba(255,255,255,.26)}
+#lb .lbx{top:16px;right:16px}
+#lb .lbp{left:16px;top:50%;margin-top:-22px}
+#lb .lbn{right:16px;top:50%;margin-top:-22px}
+@media (max-width:620px){#lb.wide figure{max-width:94vw}#lb .lbp,#lb .lbn{top:auto;bottom:18px;margin:0}#lb .lbp{left:22px}#lb .lbn{right:22px}}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{background:var(--grad);color:#fff;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:99px}
+.btn:hover{filter:brightness(1.08)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin:44px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:.92rem}
+footer{padding:48px 0 36px;color:var(--muted);font-size:.85rem}
+
+@media (max-width:620px){
+  .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -14px;padding:6px 14px 16px;scroll-padding-inline:14px}
+  .shots .sh{flex:0 0 64%;scroll-snap-align:start}
+  .shots.wide{display:grid;overflow:visible;margin:0;padding:0}
+  .sgrp{padding:16px 14px 6px}
+  .gh2{grid-template-columns:1fr}
+  .cgrid.pgrid{grid-template-columns:1fr}
+  .contact{margin-left:0;width:100%}
+  #detail h1{font-size:1.75rem}
+  .cgrid,.cgrid.main{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .cc .body{padding:10px 11px 12px}
+  .cc .name{font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="id">
+    <!-- Photo de profil : déposez votre photo dans img/profile.jpg -->
+    <div class="avatar"><span aria-hidden="true">NIR</span><img src="img/profile.jpg" alt="Photo of Njutapmvoui Idriss Rayan" onerror="this.remove()"></div>
+    <div>
+      <h1>Njutapmvoui Idriss Rayan</h1>
+      <p>Computer Science and Engineering undergraduate. AI, software engineering and cloud.</p>
+    </div>
+    <nav class="contact" aria-label="Contact">
+      <!-- TODO: vérifiez les liens -->
+      <a href="https://github.com/Idriss-rayan?tab=overview&amp;from=2025-12-01&amp;to=2025-12-31">GitHub</a>
+      <a href="https://www.linkedin.com/in/njutapmvoui-idriss-rayan-37477a28a">LinkedIn</a>
+      <a href="mailto:njutapmvoui@iut-dhaka.edu">Email</a>
+      <button type="button" class="tt" id="theme" aria-label="Switch to dark mode" title="Switch theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="home">
+    <section id="about" aria-labelledby="ah">
+      <h2 id="ah">Academic background</h2>
+      <div class="info about">
+        <p>I am a <b>Computer Science and Engineering undergraduate</b> at the <b>Islamic University of Technology (IUT)</b> in Gazipur, Bangladesh, where I have been studying since <b>2023</b> for a <b>BSc in Computer Science and Engineering</b>, with <b>graduation expected in September 2027</b>. My coursework covers <b>Data Structures &amp; Algorithms</b>, <b>Artificial Intelligence</b>, <b>Machine Learning</b>, <b>Data Mining</b>, <b>RDBMS</b> and <b>Computer Networking</b>.</p>
+        <p>Before IUT, I completed <b>two years of undergraduate studies in Applied Mathematics</b> at the <b>University of Dschang, Cameroon</b> (2021 – 2022), after a <b>Baccalauréat C</b> in 2020 (Probatoire 2019, BEPC 2017).</p>
+        <p>My main interests are <b>Artificial Intelligence and Machine Learning</b>, <b>Deep Learning</b>, <b>Computer Vision</b> and <b>cloud-based intelligent systems</b>. I plan to continue with a <b>Master&rsquo;s degree in AI and Machine Learning</b>, and I hold <b>Oracle Cloud Infrastructure certifications</b> (Multicloud Architect Professional and Data Platform Foundations Associate, 2025).</p>
+      </div>
+    </section>
+
+    <section id="github" aria-labelledby="gh">
+      <h2 id="gh">GitHub</h2>
+      <p class="lead">My contribution activity.</p>
+      <div id="ghbox"></div>
+    </section>
+
+    <section id="linkedin" aria-labelledby="lh">
+      <h2 id="lh">LinkedIn</h2>
+      <p class="lead">Highlights from my LinkedIn profile.</p>
+      <div id="libox"></div>
+    </section>
+
+    <section id="projects" aria-labelledby="ph">
+      <h2 id="ph">Projects</h2>
+      <p class="lead">Select a project to read the full description.</p>
+      <div class="cgrid pgrid" id="plist"></div>
+
+      <figure class="fig playc">
+        <a class="lbk zoom" href="img/play-console.png" data-x="My applications in the Google Play Console: Nour, Recipe, papachou, idra and araservice, each in closed testing." data-wide="1" target="_blank" rel="noopener" aria-label="Enlarge: Google Play Console">
+          <img src="img/play-console.png" alt="Google Play Console showing my published applications" loading="lazy">
+        </a>
+        <figcaption><b>My apps on Google Play Console</b>Nour, Recipe, papachou, idra and araservice, each in closed testing on Google Play.</figcaption>
+      </figure>
+    </section>
+
+    <section id="certifications" aria-labelledby="ch">
+      <h2 id="ch">Certifications</h2>
+      <p class="lead" id="clead"></p>
+      <ul class="cgrid main" id="clist"></ul>
+      <div id="courses"></div>
+    </section>
+  </div>
+
+  <!-- Vue détail d'un projet -->
+  <article id="detail" hidden></article>
+</main>
+
+<footer class="wrap">&copy; 2026 Njutapmvoui Idriss Rayan</footer>
+
+<dialog id="lb" aria-label="Screenshot viewer">
+  <button type="button" class="lbx" aria-label="Close">&times;</button>
+  <button type="button" class="lbp" aria-label="Previous screenshot">&#8249;</button>
+  <figure><img id="lbi" alt=""><figcaption><b id="lbt"></b><span id="lbd"></span><em id="lbc"></em></figcaption></figure>
+  <button type="button" class="lbn" aria-label="Next screenshot">&#8250;</button>
+</dialog>
+
+<dialog id="pv" aria-labelledby="pvt">
+  <div class="pvbar">
+    <b id="pvt"></b>
+    <a id="pvo" href="#" target="_blank" rel="noopener">Open in new tab</a>
+    <button type="button" id="pvx">Close</button>
+  </div>
+  <iframe id="pvf" title="Certificate PDF"></iframe>
+</dialog>
+
+<script>
+/* ============================================================
+   CONTENU À MODIFIER
+   - id : court, sans espaces (sert d'adresse : portfolio.html#idrastore)
+   - icon : icône de l'application (img/xxx-icon.png), affichée sur la card à la place de la capture.
+   - shots : quelques captures avec une description, affichées dans la fiche du projet.
+   - figures : même principe pour des graphiques (format paysage).
+   - image : capture d'écran du projet. Déposez-la dans le dossier img/ avec le nom indiqué (ex. img/idrastore.png).
+     Tant que le fichier n'existe pas, la card affiche un emplacement coloré avec les initiales du projet.
+   - links : ajoutez vos URL (Google Play, GitHub, démo). Un lien vide n'est pas affiché.
+   - Les sections vides (ai, result) ne sont pas affichées.
+   ============================================================ */
+const PROJECTS = [
+  {
+    id:'papachou', title:'Papachou',
+    tagline:'A school management platform that serves several institutions from one system.',
+    stack:['Flutter','Spring Boot','AWS','Claude API'],
+    role:'Software Developer', type:'Mobile app and backend',
+    status:'Delivered to a school in Cameroon, used for about a year',
+    overview:'Papachou is a digital school management platform designed to support several educational institutions at once. I developed the mobile application and the backend services, and set up the AWS cloud infrastructure that hosts the platform.',
+    built:['Mobile application built with Flutter','Backend services built with Spring Boot','Cloud hosting on AWS','Multi-institution design: one platform for several schools','Published on Google Play'],
+    ai:'The Claude API is integrated to provide AI-powered features and automation inside the application.', // TODO: décrivez 2-3 fonctionnalités IA concrètes
+    result:'Delivered to Collège Privé du Centre Social Islamique (Cameroon), where it was used for approximately one year.', // TODO: ajoutez des chiffres (élèves, classes...)
+    links:{'Google Play':'', 'GitHub':''}, image:'', icon:'img/papachou-icon.png',
+    /* Captures regroupées par thème : title, intro et liste de captures (fichiers dans img/papachou/) */
+    groups:[
+      {
+        "title": "Getting started",
+        "intro": "Early-access release on Google Play, sign-in, parent registration and a short guided tour.",
+        "shots": [
+          {
+            "src": "img/papachou/google-play-listing.jpg",
+            "title": "Google Play listing",
+            "text": "Papachou on Google Play as an Early Access release, rated 3+, installed and opened from the store."
+          },
+          {
+            "src": "img/papachou/google-play-feedback.jpg",
+            "title": "Early-access feedback",
+            "text": "The same listing with the private feedback area, where testers rate the app and leave a comment for the developer."
+          },
+          {
+            "src": "img/papachou/login.jpg",
+            "title": "Sign in",
+            "text": "A single sign-in screen with a phone number or identifier and a password. Students use the identifier given by the school, and parents can create their own account."
+          },
+          {
+            "src": "img/papachou/parent-signup.jpg",
+            "title": "Parent registration",
+            "text": "Parents register with their name, phone number and a password. The phone number becomes their identifier and lets the school link them to their children. The password rules are listed on screen."
+          },
+          {
+            "src": "img/papachou/onboarding-welcome.jpg",
+            "title": "Welcome",
+            "text": "The first onboarding step greets the user by first name and explains that school, teachers, students and parents share one app."
+          },
+          {
+            "src": "img/papachou/onboarding-overview.jpg",
+            "title": "Everything at hand",
+            "text": "The second step sums up what the app offers: grades, report cards, timetable, homework, news and payments."
+          },
+          {
+            "src": "img/papachou/onboarding-tour.jpg",
+            "title": "Guided tour",
+            "text": "A short guided tour of the key areas of the app, which can be replayed at any time from the account page."
+          },
+          {
+            "src": "img/papachou/appearance.jpg",
+            "title": "Appearance settings",
+            "text": "Each user chooses dark mode, an accent colour, a font and a text size, with a live preview of the text."
+          }
+        ]
+      },
+      {
+        "title": "Administration home",
+        "intro": "The administrator dashboard and the modules a school director uses every day.",
+        "shots": [
+          {
+            "src": "img/papachou/admin-home.jpg",
+            "title": "Administrator home",
+            "text": "Summary cards for statistics, staff management and school years, with shortcuts to the school profile and configuration."
+          },
+          {
+            "src": "img/papachou/admin-dashboard.jpg",
+            "title": "Dashboard at a glance",
+            "text": "Key counts for students, teachers and classes, the number of staff and groups, and the active school year on the first screen."
+          },
+          {
+            "src": "img/papachou/modules-school.jpg",
+            "title": "School modules",
+            "text": "The module grid, first part: school profile, configuration, reference data, classes, teachers and assignments."
+          },
+          {
+            "src": "img/papachou/modules-teaching.jpg",
+            "title": "Teaching and enrolment modules",
+            "text": "Timetable, textbook, students, enrolments and enrolment requests (with a badge counting pending ones), tuition fees and finances."
+          },
+          {
+            "src": "img/papachou/modules-results.jpg",
+            "title": "Finance and results modules",
+            "text": "Finances, report cards, evaluations and grades, class rooms, publication permissions, users, role rights and the journal."
+          },
+          {
+            "src": "img/papachou/modules-end.jpg",
+            "title": "End of the module list",
+            "text": "The bottom of the module grid, which ends with publication permissions, users, role rights and the activity journal."
+          }
+        ]
+      },
+      {
+        "title": "School setup",
+        "intro": "How a school is configured and organised for the year.",
+        "shots": [
+          {
+            "src": "img/papachou/school-config.jpg",
+            "title": "School configuration",
+            "text": "A checklist that generates the school setup from levels, series and subjects, then validates it. Academic rules, programmes, evaluation types and classes are each a step."
+          },
+          {
+            "src": "img/papachou/school-years.jpg",
+            "title": "School years",
+            "text": "Create a school year, see which one is active, and run the end-of-year steps: exam results, decisions by class, then preview and closing."
+          },
+          {
+            "src": "img/papachou/school-profile.jpg",
+            "title": "School profile",
+            "text": "A school page with cover photo, logo, address, contact, type of education, school code and a switch for appearing in enrolment searches."
+          },
+          {
+            "src": "img/papachou/classes.jpg",
+            "title": "Classes",
+            "text": "Classes grouped by level and series, with a button to add a class and a menu to edit one."
+          },
+          {
+            "src": "img/papachou/students-list.jpg",
+            "title": "Students",
+            "text": "A searchable list of all students with a filter for enrolled and not enrolled in the school year, showing class and student number on each row."
+          },
+          {
+            "src": "img/papachou/teachers-list.jpg",
+            "title": "Teachers",
+            "text": "A searchable teacher directory with a button to add a teacher."
+          }
+        ]
+      },
+      {
+        "title": "Users and permissions",
+        "intro": "Who can do what in each school.",
+        "shots": [
+          {
+            "src": "img/papachou/users.jpg",
+            "title": "Users",
+            "text": "Accounts can be searched and filtered by role, with the last connection shown and a button to add a user."
+          },
+          {
+            "src": "img/papachou/staff-by-function.jpg",
+            "title": "Staff by function",
+            "text": "Functions computed automatically from real rights: who configures the school, manages teachers, enters grades, generates and validates report cards, or collects payments."
+          },
+          {
+            "src": "img/papachou/role-rights.jpg",
+            "title": "Role rights",
+            "text": "Six roles (administrator, accountant, direction, student, teacher, supervisor), each with its own set of rights that can be opened and edited."
+          },
+          {
+            "src": "img/papachou/publication-permissions.jpg",
+            "title": "Publication permissions",
+            "text": "Choose which roles, and which individual people, can post news. Everyone can read, like and comment."
+          }
+        ]
+      },
+      {
+        "title": "Enrolment",
+        "intro": "Parents apply to a school from the app and administrators review each request.",
+        "shots": [
+          {
+            "src": "img/papachou/enrolment-form.jpg",
+            "title": "Enrolment request",
+            "text": "A parent picks the school and level, enters the child's details and adds an optional message."
+          },
+          {
+            "src": "img/papachou/enrolment-status.jpg",
+            "title": "Request tracking",
+            "text": "The parent follows each request and its status. Once accepted, the child appears under My children."
+          },
+          {
+            "src": "img/papachou/requests-pending.jpg",
+            "title": "Pending requests",
+            "text": "Administrators see each request with level, birth date, parent contact and message, and accept or refuse it."
+          },
+          {
+            "src": "img/papachou/requests-review.jpg",
+            "title": "Review a request",
+            "text": "One request in the pending tab with its Accept and Refuse buttons."
+          },
+          {
+            "src": "img/papachou/requests-accepted.jpg",
+            "title": "Accepted requests",
+            "text": "Accepted requests stay listed with a confirmation that the student is now enrolled."
+          },
+          {
+            "src": "img/papachou/requests-accepted-list.jpg",
+            "title": "Accepted history",
+            "text": "A longer list of accepted requests with levels, birth dates and the parent's note."
+          },
+          {
+            "src": "img/papachou/requests-refused.jpg",
+            "title": "Refused requests",
+            "text": "The refused tab, empty here because no request was declined."
+          }
+        ]
+      },
+      {
+        "title": "Finance",
+        "intro": "Tuition and fees from the administrator side, with receipts and disputes.",
+        "shots": [
+          {
+            "src": "img/papachou/fee-plans.jpg",
+            "title": "Fee plans",
+            "text": "Fee plans by category and level, such as tuition and the parents' association fee, each split into instalments."
+          },
+          {
+            "src": "img/papachou/fee-plan-edit.jpg",
+            "title": "Edit a fee plan",
+            "text": "Instalments with a label, an amount and a due date. A change updates every student's balance at once and is recorded in the journal."
+          },
+          {
+            "src": "img/papachou/payment-proofs.jpg",
+            "title": "Payment proofs",
+            "text": "The mobile money numbers shown to parents and a queue of payment proofs to validate or reject."
+          },
+          {
+            "src": "img/papachou/disputes.jpg",
+            "title": "Disputes",
+            "text": "A parent can contest a receipt, for example when the amount does not match what was paid. The administrator handles it here."
+          },
+          {
+            "src": "img/papachou/receipt.jpg",
+            "title": "Payment receipt",
+            "text": "A generated PDF receipt with receipt number, student, class, category, payment method, amount and a QR code that verifies its authenticity."
+          }
+        ]
+      },
+      {
+        "title": "Statistics",
+        "intro": "Charts and lists that give the school a live picture of students, staff and money.",
+        "shots": [
+          {
+            "src": "img/papachou/stats-overview.jpg",
+            "title": "Statistics overview",
+            "text": "Counts of students, teachers, classes and parents, the collection rate and the amount collected, with a boys and girls chart and students per level. Figures shown are sample data."
+          },
+          {
+            "src": "img/papachou/stats-fees.jpg",
+            "title": "Fees and cycles",
+            "text": "Students by cycle, fee recovery (expected, collected, remaining and late) and the payment status of students."
+          },
+          {
+            "src": "img/papachou/stats-payments.jpg",
+            "title": "Collections",
+            "text": "Amounts collected by category, by month and by payment method, plus the number of teaching assignments and timetable lessons."
+          },
+          {
+            "src": "img/papachou/stats-students.jpg",
+            "title": "Students and parents",
+            "text": "A searchable list by class or level with boy and girl filters, and a button to download a complete PDF report."
+          },
+          {
+            "src": "img/papachou/stats-finances.jpg",
+            "title": "Finance summary",
+            "text": "The year's summary of expected, collected, remaining and late amounts, by category and either by student or as a journal."
+          },
+          {
+            "src": "img/papachou/stats-balances.jpg",
+            "title": "Balance per student",
+            "text": "Each student's paid and remaining amount, filtered by up to date, in progress or late."
+          },
+          {
+            "src": "img/papachou/stats-teachers.jpg",
+            "title": "Teachers",
+            "text": "Each teacher with their subjects, searchable by name, subject or class."
+          },
+          {
+            "src": "img/papachou/stats-timetables.jpg",
+            "title": "Timetables",
+            "text": "Weekly hours per class, with a PDF of all classes."
+          }
+        ]
+      },
+      {
+        "title": "Timetables, grades and logs",
+        "intro": "Printable timetables, evaluations, class chat rooms and the audit trail.",
+        "shots": [
+          {
+            "src": "img/papachou/print-timetable.jpg",
+            "title": "Print the timetable",
+            "text": "Export every class in one PDF, or a single class, as a weekly grid on A4 landscape."
+          },
+          {
+            "src": "img/papachou/timetable-pdf.jpg",
+            "title": "Timetable PDF",
+            "text": "The generated grid with one page per class, colour-coded subjects, and the teacher and room on every slot."
+          },
+          {
+            "src": "img/papachou/evaluations.jpg",
+            "title": "Evaluations and grades",
+            "text": "The subjects of each class, with a button that generates the year's evaluations automatically."
+          },
+          {
+            "src": "img/papachou/class-rooms.jpg",
+            "title": "Class rooms",
+            "text": "A chat room for each class and subject, which administrators can supervise."
+          },
+          {
+            "src": "img/papachou/journal.jpg",
+            "title": "Activity journal",
+            "text": "A searchable log of actions with date, person and detail, such as sign-ins, published textbook entries and generated evaluations."
+          },
+          {
+            "src": "img/papachou/journal-history.jpg",
+            "title": "Journal history",
+            "text": "The log can be filtered by date range. Support actions, password changes and sign-ins are listed in order."
+          }
+        ]
+      },
+      {
+        "title": "News",
+        "intro": "A shared school news feed.",
+        "shots": [
+          {
+            "src": "img/papachou/news-feed.jpg",
+            "title": "News feed",
+            "text": "Posts from teachers and administration with like and comment buttons, and a Publish button for authorised users."
+          },
+          {
+            "src": "img/papachou/news-admin.jpg",
+            "title": "Administrator news",
+            "text": "The same feed in the administrator space, with the bottom navigation switching between home and news."
+          },
+          {
+            "src": "img/papachou/news-teacher.jpg",
+            "title": "Teacher news",
+            "text": "The feed as seen from the teacher space."
+          }
+        ]
+      },
+      {
+        "title": "Teacher space",
+        "intro": "What a teacher uses during the school day.",
+        "shots": [
+          {
+            "src": "img/papachou/teacher-today.jpg",
+            "title": "Today's lessons",
+            "text": "The day's lessons with time, subject, class and room. Each card opens the textbook or lets the teacher fill it in."
+          },
+          {
+            "src": "img/papachou/teacher-timetable.jpg",
+            "title": "Weekly timetable",
+            "text": "Week and day views of the teacher's timetable, with colour-coded subjects."
+          },
+          {
+            "src": "img/papachou/class-evaluations.jpg",
+            "title": "Class evaluations",
+            "text": "The evaluations of a class with a New evaluation button, shown here before the first one is created."
+          },
+          {
+            "src": "img/papachou/class-students.jpg",
+            "title": "Class list",
+            "text": "The numbered student list of a class."
+          },
+          {
+            "src": "img/papachou/textbook-list.jpg",
+            "title": "Textbook",
+            "text": "Lesson entries for today, the last 7 days or 30 days, searchable by teacher, class, subject or title."
+          },
+          {
+            "src": "img/papachou/textbook-entry.jpg",
+            "title": "Textbook entry",
+            "text": "A full lesson record with its objective, a text to study, questions and the rule to remember."
+          },
+          {
+            "src": "img/papachou/publish-menu.jpg",
+            "title": "Publish menu",
+            "text": "A teacher chooses between a message with photos and documents, a homework with due date and marks, or an exam as a PDF."
+          },
+          {
+            "src": "img/papachou/homework-form.jpg",
+            "title": "New homework form",
+            "text": "Title, instructions, mark scale, due date and time, a switch for late submissions and photo, video or PDF attachments."
+          }
+        ]
+      },
+      {
+        "title": "Grades, timetable and exams",
+        "intro": "Student grades, timetable checks, homework and the exam builder.",
+        "shots": [
+          {
+            "src": "img/papachou/student-grades.jpg",
+            "title": "Student space: grades",
+            "text": "Students see their grades for each evaluation, with the score out of 10 and an Absent mark when they missed it."
+          },
+          {
+            "src": "img/papachou/timetable.jpg",
+            "title": "Class timetable",
+            "text": "The weekly timetable of a class, grouped by day, with time, subject, teacher and room. Administrators add a slot from the same screen."
+          },
+          {
+            "src": "img/papachou/timetable-check.jpg",
+            "title": "Timetable check",
+            "text": "The app checks the timetable and confirms that no class or teacher is double-booked and that every slot follows the school time grid."
+          },
+          {
+            "src": "img/papachou/new-homework.jpg",
+            "title": "Homework",
+            "text": "Teachers publish an assignment with instructions, maximum score, due date, a late-submission setting and attachments (photos, video, PDF)."
+          },
+          {
+            "src": "img/papachou/exam-builder.jpg",
+            "title": "Exam builder",
+            "text": "Teachers compose an exam exercise by exercise, with points per question, question type, answer space and a marking scheme."
+          },
+          {
+            "src": "img/papachou/exam-pdf.jpg",
+            "title": "Exam as a PDF",
+            "text": "The exam is generated as a PDF that can be opened, downloaded and published to the class."
+          }
+        ]
+      },
+      {
+        "title": "Parent space",
+        "intro": "What a parent sees for each child.",
+        "shots": [
+          {
+            "src": "img/papachou/parent-children.jpg",
+            "title": "My children",
+            "text": "A parent sees each child with the class and the relationship."
+          },
+          {
+            "src": "img/papachou/parent-children-enrolled.jpg",
+            "title": "After enrolment",
+            "text": "A newly enrolled child joins the list once the request is accepted."
+          },
+          {
+            "src": "img/papachou/child-dashboard.jpg",
+            "title": "Child dashboard",
+            "text": "Grades, report cards, timetable, textbook, tuition fees, the child's access and a shortcut to contact teachers."
+          },
+          {
+            "src": "img/papachou/tuition-parent.jpg",
+            "title": "Tuition fees",
+            "text": "Total, paid and remaining by category, with each instalment marked late or upcoming and a Pay tab. Payments recorded by the school can be confirmed or contested."
+          },
+          {
+            "src": "img/papachou/parent-news.jpg",
+            "title": "School news",
+            "text": "The school news feed in the parent space."
+          },
+          {
+            "src": "img/papachou/school-switch.jpg",
+            "title": "Switching schools",
+            "text": "A parent with children in several schools switches between them from the top of the screen."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id:'idrastore', title:'Idrastore',
+    tagline:'A mobile e-commerce app that connects buyers and sellers.',
+    stack:['Flutter','Spring Boot','AWS','Claude API'],
+    role:'Developer', type:'Mobile app and backend', status:'Published on Google Play, hosted on AWS',
+    overview:'Idrastore is a mobile marketplace where sellers list products and buyers browse and purchase them. I built both the mobile application and the backend services, then deployed the application.',
+    built:['Mobile application built with Flutter','Backend services built with Spring Boot','Deployed on AWS','Published on Google Play'],
+    ai:'The Claude API provides intelligent features and automation in the application.', // TODO: précisez la fonctionnalité
+    result:'', links:{'Google Play':'', 'GitHub':''}, image:'', icon:'img/idrastore-icon.png',
+    /* Captures d'écran affichées dans la fiche du projet (fichiers dans img/idrastore/) */
+    shots:[
+      {src:'img/idrastore/feed.jpg', title:'Social feed', text:'A home feed of publications from sellers, such as weekly promotions and new arrivals, with likes, comments and view counts.'},
+      {src:'img/idrastore/messages.jpg', title:'Messages', text:'Buyers and sellers chat directly. A conversation about a product shows which product is being discussed.'},
+      {src:'img/idrastore/follow.jpg', title:'Discover and follow', text:'Users browse other users, follow them, open their shop or start a conversation.'},
+      {src:'img/idrastore/seller-profile.jpg', title:'Seller profile', text:"A seller profile shows the number of followers, a link to the shop and the seller's publications."},
+      {src:'img/idrastore/admin.jpg', title:'Administration', text:'An admin panel with sections for requests, payments, products and announcements, and a switch to block or reactivate the app with a message shown to users.'}
+    ]
+  },
+  {
+    id:'nour', title:'Nour',
+    tagline:'An Islamic application with the complete Quran and supplications.',
+    stack:['Flutter','Claude API'],
+    role:'Developer', type:'Mobile app', status:'',
+    overview:'Nour brings the complete Quran and a collection of supplications into one mobile application, with guidance and indicators that help the reader keep track of their reading.',
+    built:['Complete Quran reader','Supplications','Reading guidance and reading indicators','Built with Flutter'],
+    ai:'AI-powered functionality was explored through the Claude API.',
+    result:'', links:{'Google Play':'', 'GitHub':''}, image:'', icon:'img/nour-icon.png',
+    /* Captures d'écran affichées dans la fiche du projet (fichiers dans img/nour/) */
+    shots:[
+      {src:'img/nour/quran.jpg', title:'The Holy Quran', text:'The 114 surahs with the French translation, downloaded once and then available offline.'},
+      {src:'img/nour/competition.jpg', title:'Quiz competition', text:'A weekly competition with quiz categories such as Pillars, Faith, Quran, Prophets, Seerah, Prayer and Ramadan.'}
+    ]
+  },
+  {
+    id:'ara', title:'ARA Service',
+    tagline:'A mobile app for shopping, laundry and made-to-measure fashion services.',
+    stack:[], // TODO: ajoutez la stack (ex. 'Flutter', 'Spring Boot')
+    role:'', // TODO: votre rôle (ex. 'Developer')
+    type:'Mobile app', status:'',
+    overview:'ARA Service brings shopping, household products, laundry and pressing, and made-to-measure fashion together in one mobile application.',
+    built:['Home screen with service categories and a publications carousel','Product catalogue with search, prices and a cart button','Pressing service: washing, ironing and alterations with price and turnaround time per item','Fashion and tailoring section with made-to-measure creations by category','Account screen with verified email'],
+    ai:'', result:'', links:{'Google Play':'', 'GitHub':''}, image:'', icon:'img/ara-icon.png',
+    /* Captures d'écran affichées dans la fiche du projet (fichiers dans img/ara/) */
+    shots:[
+      {src:'img/ara/home.jpg', title:'Home', text:'Service categories (shopping, household products, pressing, fashion and tailoring), a publications carousel and popular products.'},
+      {src:'img/ara/fashion.jpg', title:'Fashion and tailoring', text:'Made-to-measure creations browsed by category, with a price on each item.'},
+      {src:'img/ara/pressing.jpg', title:'Pressing', text:'Laundry services (washing, ironing, alterations) with price and turnaround time for each item, and a first-order discount.'},
+      {src:'img/ara/search.jpg', title:'Product search', text:'Search and browse household products with prices and an add-to-cart button.'}
+    ]
+  },
+  {
+    id:'employee-manager', title:'Employee Manager', // TODO: remplacez par le vrai nom de l'application
+    tagline:'A mobile app to manage a company\'s employees.',
+    stack:[], // TODO: ajoutez la stack (ex. 'Flutter')
+    role:'', // TODO: votre rôle (ex. 'Developer')
+    type:'Mobile app', status:'',
+    overview:'This mobile app keeps an employee directory. Users add employees, review their details, move deleted employees to a recycle bin and download an employee sheet.',
+    built:['Employee cards with contact details and position, with the salary hidden by default','Add-employee form with name, salary, email, phone number (Cameroon +237 prefix with a digit counter) and position','Recycle bin that keeps deleted employees with their deletion date','Download screen with the full employee sheet'],
+    ai:'', result:'', links:{'Google Play':'', 'GitHub':''}, image:'', icon:'img/employee-manager-icon.png',
+    /* Captures d'écran affichées dans la fiche du projet (fichiers dans img/employee-manager/) */
+    shots:[
+      {src:'img/employee-manager/card.jpg', title:'Employee card', text:'Each employee appears as a card with contact details and position. The salary is hidden by default, and the card has a delete button.'},
+      {src:'img/employee-manager/add-employee.jpg', title:'Add an employee', text:'A form for first name, last name, salary, email, phone number with a country prefix and digit counter, and position held.'},
+      {src:'img/employee-manager/recycle-bin.jpg', title:'Recycle bin', text:'Deleted employees move to a recycle bin that shows their position, salary and the date and time of deletion.'},
+      {src:'img/employee-manager/download.jpg', title:'Download', text:'An employee sheet with name, salary, email, phone and position, and a button to download it.'}
+    ]
+  },
+  {
+    id:'sms-spam', title:'SMS Spam Detection',
+    tagline:'A comparison of seven machine-learning models that classify SMS messages as spam or not.',
+    stack:['Python','NumPy','scikit-learn','Keras / TensorFlow','Pandas','Matplotlib','Google Colab'],
+    role:'Author, with one co-author', type:'Machine learning research', status:'Written up as a research paper',
+    overview:'This project compares seven classifiers on the public SMS Spam Collection: 5,169 unique messages after removing duplicates, 12.6% of them spam. Two models, Logistic Regression and a Multilayer Perceptron, are implemented from scratch with NumPy and checked against scikit-learn. The other four use scikit-learn and Keras.',
+    built:['Exploratory data analysis: message length, digit count, vocabulary and class balance','TF-IDF features (2,850 terms) for six models, and word-embedding sequences for the CNN','Logistic Regression and Multilayer Perceptron written from scratch with NumPy, validated against scikit-learn','Naive Bayes, linear SVM, Random Forest and a TextCNN built with scikit-learn and Keras','Evaluation with accuracy, precision, recall, F1 and ROC-AUC on a stratified 80/20 split','A research paper with the full method and results'],
+    ai:'',
+    result:'The TextCNN performed best, with an F1-score of 0.934, a recall of 91.6% and an AUC of 0.9974. The linear SVM followed (F1 0.922), then the from-scratch MLP (F1 0.904). Naive Bayes had the highest precision, at 99.1%. The from-scratch Logistic Regression matched scikit-learn\'s within 0.01 on every metric.',
+    links:{'Paper':'papers/sms-spam-detection.pdf', 'GitHub':'', 'Notebook':''},
+    image:'img/sms-spam/metrics-heatmap.jpg',
+    /* Figures du papier (fichiers dans img/sms-spam/) */
+    figures:[
+      {src:'img/sms-spam/class-distribution.jpg', title:'Class balance', text:'4,516 ham messages (87.4%) and 653 spam (12.6%). Because of this imbalance, precision, recall and F1 are used instead of accuracy alone.'},
+      {src:'img/sms-spam/top-words.jpg', title:'Most frequent words', text:'Ham messages use conversational words, while spam is dominated by words such as call, free, claim, prize and urgent.'},
+      {src:'img/sms-spam/roc-curves.jpg', title:'ROC curves', text:'All seven models reach an AUC between 0.988 and 0.997. The TextCNN scores highest.'}
+    ]
+  }
+];
+
+/* Certifications officielles. img : image du certificat (miniature), files : [[libellé, fichier PDF], ...] */
+const CERTS = [
+  {title:'Oracle Cloud Infrastructure 2025 Certified Multicloud Architect Professional', issuer:'Oracle', date:'Oct 10, 2025', detail:'Exam 1Z0-1151-25', img:'certificates/thumbs/oracle-multicloud-architect-professional.jpg', files:[['View certificate','certificates/oracle-multicloud-architect-professional.pdf']]},
+  {title:'Oracle Data Platform 2025 Certified Foundations Associate', issuer:'Oracle', date:'Oct 7, 2025', detail:'Exam 1Z0-1195-25. Score 93% (pass mark 65%)', img:'certificates/thumbs/oracle-data-platform-foundations-associate.jpg', files:[['View certificate','certificates/oracle-data-platform-foundations-associate.pdf'],['View score report','certificates/oracle-data-platform-score-report.pdf']]},
+  {title:'AWS Cloud Practitioner Essentials', issuer:'AWS Training and Certification', date:'Oct 14, 2025', detail:'Course completion', img:'certificates/thumbs/aws-cloud-practitioner-essentials.jpg', files:[['View certificate','certificates/aws-cloud-practitioner-essentials.pdf']]}
+];
+
+/* Certificats de cours (LinkedIn Learning), par thème : [titre, date, durée, fichier PDF]
+   L'image est déduite du nom du PDF : certificates/thumbs/<même nom>.jpg */
+const COURSES = [{"g": "Cloud, DevOps and Linux", "items": [["Learning Linux Shell Scripting", "Oct 7, 2025", "1 h 26 min", "certificates/learning-linux-shell-scripting.pdf"], ["Multicloud Application Infrastructure as Code with Pulumi", "Oct 7, 2025", "1 h 23 min", "certificates/multicloud-application-infrastructure-as-code-with-pulumi.pdf"], ["Advanced Terraform", "Oct 5, 2025", "2 h 25 min", "certificates/advanced-terraform.pdf"], ["Learning Ansible", "Oct 5, 2025", "1 h", "certificates/learning-ansible.pdf"], ["LPIC-1 Exam 101 (Version 5.0) Cert Prep", "Oct 2, 2025", "7 h 14 min", "certificates/lpic-1-exam-101-version-5-0-cert-prep.pdf"], ["LPIC-1 Exam 102 (Version 5.0) Cert Prep", "Oct 2, 2025", "5 h 5 min", "certificates/lpic-1-exam-102-version-5-0-cert-prep.pdf"], ["Prepare for the Linux Professional Institute LPIC-1 (101-500 and 102-500) Exams (Learning Path)", "Oct 2, 2025", "12 h 19 min", "certificates/prepare-for-the-linux-professional-institute-lpic-1-101-500-and-102-50.pdf"], ["Docker on AWS", "Oct 1, 2025", "1 h 43 min", "certificates/docker-on-aws.pdf"], ["Jenkins Essential Training", "Sep 30, 2025", "2 h 35 min", "certificates/jenkins-essential-training.pdf"], ["Learning GitLab", "Sep 30, 2025", "1 h 8 min", "certificates/learning-gitlab.pdf"], ["Git Essential Training", "Sep 27, 2025", "1 h 42 min", "certificates/git-essential-training.pdf"]]}, {"g": "Python and programming", "items": [["Rust Essential Training", "Oct 24, 2025", "6 h 47 min", "certificates/rust-essential-training.pdf"], ["8 Things You Must Know in Python", "Oct 14, 2025", "50 min", "certificates/8-things-you-must-know-in-python.pdf"], ["Getting Started with Python (Learning Path)", "Oct 14, 2025", "17 h 38 min", "certificates/getting-started-with-python-learning-path.pdf"], ["Level Up: Python", "Oct 14, 2025", "57 min", "certificates/level-up-python.pdf"], ["Programming Foundations: Data Structures", "Oct 14, 2025", "2 h 46 min", "certificates/programming-foundations-data-structures.pdf"], ["Python Practice: Real-World Coding Challenges", "Oct 14, 2025", "46 min", "certificates/python-practice-real-world-coding-challenges.pdf"], ["Learning the Python 3 Standard Library", "Oct 13, 2025", "2 h 16 min", "certificates/learning-the-python-3-standard-library.pdf"], ["Python Essential Training", "Oct 12, 2025", "4 h 23 min", "certificates/python-essential-training.pdf"], ["Python Object-Oriented Programming", "Oct 12, 2025", "1 h 56 min", "certificates/python-object-oriented-programming.pdf"], ["Learning Python", "Oct 11, 2025", "3 h 41 min", "certificates/learning-python.pdf"], ["Programming Foundations: Beyond the Fundamentals", "Sep 4, 2024", "3 h 6 min", "certificates/programming-foundations-beyond-the-fundamentals.pdf"], ["Programming Foundations: Fundamentals", "Aug 31, 2024", "3 h 10 min", "certificates/programming-foundations-fundamentals.pdf"]]}, {"g": "Web, mobile, data and AI", "items": [["Databases for Node.js Developers", "Oct 24, 2025", "4 h 4 min", "certificates/databases-for-node-js-developers.pdf"], ["Choosing a Database: PostgreSQL, MySQL, Mongo, and Cloud", "Oct 14, 2025", "1 h 18 min", "certificates/choosing-a-database-postgresql-mysql-mongo-and-cloud.pdf"], ["MySQL Data Analysis", "Oct 14, 2025", "4 h 30 min", "certificates/mysql-data-analysis.pdf"], ["Learning npm: A Package Manager", "Oct 7, 2025", "55 min", "certificates/learning-npm-a-package-manager.pdf"], ["Node.js Essential Training", "Oct 7, 2025", "1 h 19 min", "certificates/node-js-essential-training.pdf"], ["Flutter Essential Training: Build for Multiple Platforms", "Sep 29, 2025", "7 h 57 min", "certificates/flutter-essential-training-build-for-multiple-platforms.pdf"], ["Generative AI: The Evolution of Thoughtful Online Search", "Sep 19, 2024", "31 min", "certificates/generative-ai-the-evolution-of-thoughtful-online-search.pdf"], ["What Is Generative AI?", "Sep 9, 2024", "1 h 3 min", "certificates/what-is-generative-ai.pdf"]]}, {"g": "Software development and career", "items": [["SAP S/4HANA Essential Training", "Oct 15, 2025", "1 h 35 min", "certificates/sap-s-4hana-essential-training.pdf"], ["Career Essentials in Software Development by Microsoft and LinkedIn (Learning Path)", "Sep 8, 2024", "8 h 20 min", "certificates/career-essentials-in-software-development-by-microsoft-and-linkedin-le.pdf"], ["Introduction to Career Skills in Software Development", "Sep 1, 2024", "2 h 2 min", "certificates/introduction-to-career-skills-in-software-development.pdf"]]}];
+
+/* GitHub : chiffres et détails d'après vos captures. **texte** s'affiche en gras. */
+const GITHUB = {
+  url:'https://github.com/Idriss-rayan?tab=overview&from=2025-12-01&to=2025-12-31',
+  name:'Njutapmvoui', handle:'Idriss-rayan',
+  stats:[['113','followers'],['95','following'],['39','repositories'],['48','stars given'],['863','contributions in 2025'],['271','contributions in 2026']],
+  details:[
+    '**Profile:** Njutapmvoui (**Idriss-rayan**), based in **Bangladesh**, linked to my LinkedIn profile.',
+    '**Profile picture:** the **Oracle Certified Foundations Associate** badge (Oracle Data Platform Foundations, 2025).',
+    '**Pinned repositories:** **fooddelivry** (JavaScript) and **papachou_v1** (HTML).',
+    '**2025:** **863 contributions** across the year, almost all of them commits (**100% commits** in the activity overview). Contributed to **chat007**, **familyquiz**, **recipe007** and **22 other repositories**.',
+    '**2026:** **271 contributions** so far. Contributed to **IdraStore**, **Idriss-rayan** (profile repository), **papachou_project** and **11 other repositories**, with **98% commits**.',
+    '**Community:** **113 followers**, **95 following** and **48 starred repositories**.'
+  ],
+  images:[
+    {src:'img/github-contributions.png', caption:'Contributions in 2025', text:'863 contributions in 2025, with the contribution graph, pinned repositories and activity overview.', ratio:'2 / 1'},
+    {src:'img/github-indicators.png', caption:'Contributions in 2026', text:'271 contributions in 2026, with the contribution graph and the repositories contributed to this year.', ratio:'2 / 1'}
+  ]
+};
+
+/* LinkedIn : chiffres et détails d'après vos captures. **texte** s'affiche en gras. */
+const LINKEDIN = {
+  url:'https://www.linkedin.com/in/njutapmvoui-idriss-rayan-37477a28a',
+  name:'Njutapmvoui Idriss Rayan',
+  stats:[['2,014','followers'],['500+','connections']],
+  details:[
+    '**Headline:** **Computer Engineering Student**, based in **Dhaka, Bangladesh**. The profile is **verified** and lists **Islamic University of Technology**.',
+    '**Open to volunteer** for the cause **Education**.',
+    '**Latest post:** the research paper **SMS Spam Detection Using Classical and Neural Machine Learning Approaches**, shared as a **5-page document**.',
+    '**GitHub post:** a screenshot of my GitHub profile and its **863 contributions in 2025**.',
+    '**Certification post:** the **Oracle Certified Foundations Associate** certification from Oracle University, earned on **October 7, 2025**.',
+    '**App post:** my **Recipe** app, published on **Google Play** by Papachou.'
+  ],
+  images:[
+    {src:'img/linkedin-1.png', caption:'Profile', text:'My LinkedIn profile: headline, location, connections and the volunteering cause.', ratio:'993 / 824'},
+    {src:'img/linkedin-2.png', caption:'Research paper and GitHub posts', text:'The SMS spam detection paper and my GitHub profile, with 2,014 followers shown.', ratio:'1568 / 737'},
+    {src:'img/linkedin-3.png', caption:'Certification and app posts', text:'The Oracle Certified Foundations Associate certificate and the Recipe app on Google Play.', ratio:'993 / 824'}
+  ]
+};
+
+/* ============================================================
+   CODE (pas besoin de modifier en dessous)
+   ============================================================ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BASE = document.title;
+const thumbOf = pdf => 'certificates/thumbs/' + pdf.split('/').pop().replace(/\.pdf$/i, '.jpg');
+const hide = img => { img.parentNode.style.display = 'none'; };
+window.hideImg = hide;
+
+/* Emplacement d'image : affiche l'image si le fichier existe, sinon un emplacement vide */
+const slot = (src, alt, label, cls = '', ratio = '') =>
+  `<div class="shot ${cls}"${ratio ? ` style="--ar:${esc(ratio)}"` : ''}>${src && /\bicon\b/.test(cls) ? `<img class="bg" src="${esc(src)}" alt="" aria-hidden="true" onerror="this.remove()">` : ''}${src ? `<img${/\bicon\b/.test(cls) ? ' class="logo"' : ''} src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()">` : ''}<span class="ph">${label}</span></div>`;
+const initials = t => t.split(/\s+/).map(w => w[0]).join('').slice(0, 3).toUpperCase();
+
+/* Projets : grille de cards */
+$('#plist').innerHTML = PROJECTS.map(p =>
+  `<a class="pc" href="#${esc(p.id)}">${slot(p.icon || p.image, p.title + (p.icon ? ' icon' : ' screenshot'), `<span class="big">${esc(initials(p.title))}</span>`, p.icon ? 'proj icon' : 'proj')}
+     <div class="body"><span class="t">${esc(p.title)}</span><span class="d">${esc(p.tagline)}</span><span class="s">${p.stack.map(esc).join(', ')}</span></div></a>`
+).join('');
+
+/* Texte avec **gras** : le texte est d'abord échappé, puis les paires ** deviennent <b> */
+const rich = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+
+/* Carte d'informations (chiffres clés + détails) et captures cliquables, partagées par GitHub et LinkedIn */
+const socialBox = (d, btnLabel, gridClass, defRatio, alt) =>
+  `<div class="info">
+     <div class="stats">${d.stats.map(([n,l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('')}</div>
+     <ul class="det">${d.details.map(t => `<li>${rich(t)}</li>`).join('')}</ul>
+     ${d.url ? `<a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(btnLabel)}</a>` : ''}
+   </div>
+   <div class="${gridClass}">${d.images.map(m => `<figure class="fig"><a class="lbk zoom" href="${esc(m.src)}" data-x="${esc(m.text || '')}" data-wide="1" target="_blank" rel="noopener" aria-label="Enlarge: ${esc(m.caption || alt)}">${slot(m.src, m.caption || alt, `<b>${esc(m.caption || alt)}</b>${esc(m.src)}`, 'fit', m.ratio || defRatio)}</a>${m.caption ? `<figcaption><b>${esc(m.caption)}</b>${m.text ? esc(m.text) : ''}</figcaption>` : ''}</figure>`).join('')}</div>`;
+
+$('#ghbox').innerHTML = socialBox(GITHUB, 'View GitHub profile', 'gh2', '2 / 1', 'GitHub contributions');
+$('#libox').innerHTML = socialBox(LINKEDIN, 'View LinkedIn profile', 'li', '4 / 3', 'LinkedIn screenshot');
+
+/* Certifications officielles : grande grille */
+$('#clist').innerHTML = CERTS.map(c => {
+  const main = c.files[0][1];
+  return `<li class="cc">
+    ${c.img ? `<a class="img" href="${esc(main)}" target="_blank" rel="noopener" aria-label="${esc(c.title)}"><img src="${esc(c.img)}" alt="Certificate: ${esc(c.title)}" loading="lazy" onerror="hideImg(this)"></a>` : ''}
+    <div class="body">
+      <a class="name" href="${esc(main)}" target="_blank" rel="noopener">${esc(c.title)}</a>
+      <span class="m">${esc(c.issuer)} · ${esc(c.date)}</span>
+      <span class="m">${esc(c.detail)}</span>
+      <div class="fl">${c.files.map(([k,u]) => `<a class="f" href="${esc(u)}" target="_blank" rel="noopener">${esc(k)}</a>`).join('')}</div>
+    </div>
+  </li>`;
+}).join('');
+
+/* Certificats de cours : une grille par thème */
+const total = COURSES.reduce((n,g) => n + g.items.length, 0);
+$('#clead').textContent = `${CERTS.length} professional certifications and ${total} course certificates. Select any certificate to open it.`;
+$('#courses').innerHTML = COURSES.map(g =>
+  `<h3 class="grp">${esc(g.g)} <span>${g.items.length}</span></h3>
+   <ul class="cgrid">${g.items.map(([t,d,h,f]) =>
+    `<li class="cc">
+       <a class="img" href="${esc(f)}" target="_blank" rel="noopener" aria-label="${esc(t)}"><img src="${esc(thumbOf(f))}" alt="Certificate: ${esc(t)}" loading="lazy" onerror="hideImg(this)"></a>
+       <div class="body">
+         <a class="name" href="${esc(f)}" target="_blank" rel="noopener">${esc(t)}</a>
+         <span class="m">${esc([d,h].filter(Boolean).join(' · '))}</span>
+       </div>
+     </li>`).join('')}</ul>`
+).join('');
+
+/* Visionneuse : un clic sur une miniature ou un titre ouvre le PDF dans une fenêtre.
+   Sans JavaScript, ou sur un navigateur qui ne sait pas afficher un PDF (téléphone), le PDF s'ouvre dans un nouvel onglet. */
+const pv = $('#pv'), pvf = $('#pvf');
+document.addEventListener('click', e => {
+  const a = e.target.closest('#certifications a[href$=".pdf"]');
+  if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  if (!pv.showModal || navigator.pdfViewerEnabled === false || matchMedia('(max-width:620px)').matches) return;
+  e.preventDefault();
+  const card = a.closest('.cc'), name = card ? card.querySelector('.name').textContent : 'Certificate';
+  $('#pvt').textContent = a.closest('.fl') ? `${name} – ${a.textContent}` : name;
+  $('#pvo').href = a.href;
+  pvf.src = a.getAttribute('href') + '#view=FitH';
+  pv.showModal();
+});
+pv.addEventListener('close', () => { pvf.src = 'about:blank'; });
+pv.addEventListener('click', e => { if (e.target === pv) pv.close(); });
+$('#pvx').addEventListener('click', () => pv.close());
+
+/* Galerie d'images avec légende : titre en gras + description. Un clic ouvre la visionneuse. */
+const shotHTML = s => `<figure class="sh"><a class="lbk" href="${esc(s.src)}" data-x="${esc(s.text)}" target="_blank" rel="noopener"><img src="${esc(s.src)}" alt="${esc(s.title)}" loading="lazy" decoding="async" onload="if(this.naturalHeight/this.naturalWidth<1.8)this.style.aspectRatio=this.naturalWidth+' / '+this.naturalHeight"></a><figcaption><b>${esc(s.title)}</b>${esc(s.text)}</figcaption></figure>`;
+const gallery = (list, cls = '') => list && list.length
+  ? `<div class="shots ${cls}">${list.map(shotHTML).join('')}</div>`
+  : '';
+/* Captures regroupées par thème : navigation par pastilles puis un bloc par groupe */
+const groupsHTML = groups => groups && groups.length
+  ? `<div class="gnav" aria-label="Jump to a group of screens">${groups.map((g,i) => `<button type="button" data-g="g${i}">${esc(g.title)}</button>`).join('')}</div>`
+    + groups.map((g,i) => `<div class="sgrp" id="g${i}"><h4><span class="n">${i+1}</span>${esc(g.title)}<span class="c">${g.shots.length}</span></h4>${g.intro ? `<p class="gi">${esc(g.intro)}</p>` : ''}${gallery(g.shots)}</div>`).join('')
+  : '';
+
+function section(title, body){ return body ? `<section class="sec"><h3>${title}</h3>${body}</section>` : ''; }
+
+function showDetail(i){
+  const p = PROJECTS[i], prev = PROJECTS[i-1], next = PROJECTS[i+1];
+  const facts = [['Role',p.role],['Type',p.type],['Status',p.status]].filter(f => f[1]);
+  const links = Object.entries(p.links || {}).filter(([,u]) => u);
+  $('#detail').innerHTML =
+    `<a class="back" href="#projects">Back to projects</a>
+     <h1>${esc(p.title)}</h1>
+     <p class="tag">${esc(p.tagline)}</p>
+     <div class="chips">${p.stack.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div>
+     ${p.image ? `<img class="dimg" src="${esc(p.image)}" alt="${esc(p.title)} screenshot" onerror="this.remove()">` : ''}
+     <dl class="facts">${facts.map(([k,v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+     ${section('Overview', p.overview && `<p>${esc(p.overview)}</p>`)}
+     ${section('What I built', p.built && p.built.length ? `<ul>${p.built.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : '')}
+     ${p.groups ? section(`App screens <span class="cnt">${p.groups.reduce((n,g) => n + g.shots.length, 0)}</span>`, groupsHTML(p.groups)) : section('App screens', gallery(p.shots))}
+     ${section('Figures', gallery(p.figures, 'wide'))}
+     ${section('AI features', p.ai && `<p>${esc(p.ai)}</p>`)}
+     ${section('Result', p.result && `<p>${esc(p.result)}</p>`)}
+     ${links.length ? `<div class="links">${links.map(([k,u]) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(k)}</a>`).join('')}</div>` : ''}
+     <nav class="pn" aria-label="Other projects"><span>${prev ? `<a href="#${esc(prev.id)}">Previous: ${esc(prev.title)}</a>` : ''}</span><span>${next ? `<a href="#${esc(next.id)}">Next: ${esc(next.title)}</a>` : ''}</span></nav>`;
+  document.title = `${p.title} – ${BASE}`;
+}
+
+function route(){
+  const id = decodeURIComponent(location.hash.slice(1));
+  const i = PROJECTS.findIndex(p => p.id === id);
+  $('#home').hidden = i > -1;
+  $('#detail').hidden = i < 0;
+  if (i > -1){ showDetail(i); window.scrollTo(0,0); $('#detail h1').setAttribute('tabindex','-1'); $('#detail h1').focus({preventScroll:true}); }
+  else {
+    document.title = BASE;
+    const el = id && document.getElementById(id);
+    el ? el.scrollIntoView() : window.scrollTo(0,0);
+  }
+}
+addEventListener('hashchange', route);
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#detail').hidden && !document.querySelector('dialog[open]')) location.hash = 'projects'; });
+
+/* Pastilles de groupes : défilement vers le groupe choisi */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.gnav button');
+  if (b) document.getElementById(b.dataset.g).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block:'start'});
+});
+
+/* Visionneuse d'images : flèches du clavier, Échap et clic à l'extérieur pour fermer */
+const lb = $('#lb'); let lbList = [], lbI = 0;
+function lbShow(i){
+  lbI = (i + lbList.length) % lbList.length;
+  const a = lbList[lbI], img = a.querySelector('img'); lb.classList.toggle('wide', !!a.dataset.wide);
+  $('#lbi').src = a.getAttribute('href'); $('#lbi').alt = img.alt;
+  $('#lbt').textContent = img.alt; $('#lbd').textContent = a.dataset.x || '';
+  $('#lbc').textContent = `${lbI + 1} / ${lbList.length}`;
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('#detail a.lbk, #github a.lbk, #linkedin a.lbk, #projects a.lbk');
+  if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || !lb.showModal) return;
+  e.preventDefault();
+  lbList = [...a.closest('#detail, #github, #linkedin, #projects').querySelectorAll('a.lbk')];
+  lbShow(lbList.indexOf(a)); lb.showModal();
+});
+lb.addEventListener('click', e => {
+  if (e.target.closest('.lbx') || e.target === lb) lb.close();
+  else if (e.target.closest('.lbp')) lbShow(lbI - 1);
+  else if (e.target.closest('.lbn')) lbShow(lbI + 1);
+});
+lb.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') lbShow(lbI - 1);
+  if (e.key === 'ArrowRight') lbShow(lbI + 1);
+});
+
+/* Thème clair / sombre : suit le système tant que le visiteur n'a rien choisi, puis garde son choix */
+const themeBtn = $('#theme'), sysDark = matchMedia('(prefers-color-scheme:dark)');
+const currentTheme = () => document.documentElement.getAttribute('data-theme') || (sysDark.matches ? 'dark' : 'light');
+function paintTheme(){
+  const dark = currentTheme() === 'dark';
+  themeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  themeBtn.title = dark ? 'Light mode' : 'Dark mode';
+}
+themeBtn.addEventListener('click', () => {
+  const next = currentTheme() === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  try { localStorage.setItem('theme', next); } catch (e) {}
+  paintTheme();
+});
+sysDark.addEventListener('change', () => { let saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {} if (!saved) { document.documentElement.removeAttribute('data-theme'); paintTheme(); } });
+paintTheme();
+route();
+</script>
+</body>
+</html>
